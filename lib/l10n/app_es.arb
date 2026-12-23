@@ -14885,5 +14885,13 @@
     "serverMessages": "Mensajes",
     "@serverMessages": {
         "description": "Menu button and window title for messages sent by the server admin"
-    }
+    },
+    "liveTvCategoryDisplay": "Filtros de la guía de TV en directo",
+    "liveTvProgrammeCategories": "Categorías de programas",
+    "liveTvChannelGroups": "Grupos de canales",
+    "guideAllChannels": "Todos los canales",
+    "guideSearchChannels": "Buscar canales",
+    "guideSearchGroups": "Buscar grupos",
+    "guideSearchGroupsAndCategories": "Buscar grupos y categorías",
+    "guideLoadingListings": "Cargando la programación…"
 }

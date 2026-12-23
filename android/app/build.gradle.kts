@@ -72,7 +72,7 @@ android {
             versionName = flutter.versionName
             ndk { abiFilters += abis }
             manifestPlaceholders["appName"] =
-                if (testIdSuffix.isEmpty()) baseAppName else "$baseAppName Test"
+                if (testIdSuffix.isEmpty()) baseAppName else "$baseAppName cerca"
         }
         create("mobile-beta") {
             dimension = "device"

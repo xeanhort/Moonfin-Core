@@ -36,6 +36,9 @@ resolve_flutter() {
   exit 1
 }
 
+# Installs next to the official app, with its own data
+export MOONFIN_TEST_ID_SUFFIX="${MOONFIN_TEST_ID_SUFFIX:-.cerca}"
+
 FLUTTER="$(resolve_flutter)"
 
 # On CI, the Gradle and Kotlin daemons left over from the APK build still hold
@@ -91,6 +94,8 @@ fi
 
 echo "APK created: $APK_SOURCE"
 echo "APK copied to root: $APK_OUTPUT"
+
+exit 0  # this branch is only for a test APK
 
 stop_gradle_daemons_on_ci
 echo "Building Android App Bundle..."

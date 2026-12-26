@@ -196,6 +196,7 @@ class _PremiereDetailContentState extends State<PremiereDetailContent>
     final ratings = RatingsRow.forDetailScreen(
       item: item,
       extraRatings: _vm.ratings,
+      ratingPages: _vm.ratingPages,
       prefs: widget.prefs,
       centered: true,
     );

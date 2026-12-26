@@ -4175,6 +4175,7 @@ class _ModernDetailContentState extends State<ModernDetailContent> {
     final ratingsRow = RatingsRow.forDetailScreen(
       item: item,
       extraRatings: _vm.ratings,
+      ratingPages: _vm.ratingPages,
       prefs: widget.prefs,
     );
 
@@ -5208,6 +5209,7 @@ class _ModernDetailContentState extends State<ModernDetailContent> {
     final ratingsRow = RatingsRow.forDetailScreen(
       item: item,
       extraRatings: _vm.ratings,
+      ratingPages: _vm.ratingPages,
       prefs: widget.prefs,
     );
 
